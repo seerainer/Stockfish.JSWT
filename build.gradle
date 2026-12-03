@@ -69,7 +69,7 @@ dependencies {
     // GraalVM Polyglot API for Stockfish WASM integration
     implementation 'org.graalvm.polyglot:polyglot:25.6.5.1'
     implementation 'org.graalvm.polyglot:js:25.6.5.1'
-    implementation 'org.graalvm.polyglot:wasm:25.5.5.0.3'
+    implementation 'org.graalvm.polyglot:wasm:25.6.5.1'
 
     // Testing dependencies
     testImplementation 'org.junit.jupiter:junit-jupiter:6.1.3'
